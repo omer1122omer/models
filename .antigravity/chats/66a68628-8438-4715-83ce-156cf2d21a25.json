@@ -3,7 +3,7 @@
   "name": "/models",
   "createdAt": "2026-12-02T23:39:25.387Z",
   "filename": "66a68628-8438-4715-83ce-156cf2d21a25.json",
-  "geminiStarted": false,
+  "geminiStarted": true,
   "messages": [
     {
       "id": "aa04f048-ff0f-4c15-b53d-61728a1d93ee",
@@ -15,6 +15,90 @@
       "parent_message_id": null,
       "created_at": "2026-12-02T23:41:09.316Z",
       "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "2ed14fba-2498-4752-a2af-d1036c539cf8",
+      "role": "agent",
+      "content": "`/models` isn't supported as a slash command here (it came through as a regular message), so I can't list or switch models for you from chat.\n\nYou're currently chatting with **Gemini 4 Neon** (High). To view or change the model, use the model picker in the app's UI/settings.",
+      "status": "completed",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "aa04f048-ff0f-4c15-b53d-61728a1d93ee",
+      "created_at": "2026-12-02T23:41:26.556Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "120e8e79-9240-4cbd-af66-b1488a4abfe9",
+      "role": "user",
+      "content": "/models",
+      "status": "pending",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T23:41:26.557Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "0df069e8-0e81-41f7-9791-b708c5069139",
+      "role": "agent",
+      "content": "`/models` still isn't being handled as a slash command by the app — it's coming straight through to me as a normal chat message, so I can't list or switch models from here.\n\nYou're currently on **Gemini 4 Neon** (High). If you're trying to switch models, try checking the app's model selector/settings (or `/model` if your client expects the singular command). Otherwise, let me know what you'd like to work on!",
+      "status": "completed",
+      "model": "gemini-4-neon-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "120e8e79-9240-4cbd-af66-b1488a4abfe9",
+      "created_at": "2026-12-02T23:41:38.760Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "1781ab7c-7463-4640-a535-45e5bbd0fe97",
+      "role": "user",
+      "content": "Now ?",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-low",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T23:42:19.215Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "f88fb992-0da8-4702-8ffe-cd32be87d335",
+      "role": "agent",
+      "content": "Yes, you're now chatting with **Gemini 4 Hydrogen (Low)**. What would you like to work on?",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-low",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "1781ab7c-7463-4640-a535-45e5bbd0fe97",
+      "created_at": "2026-12-02T23:42:23.135Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "b28cc17e-6285-4785-8951-77125f021a45",
+      "role": "user",
+      "content": "Ne qeder token isledir ?",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-low",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-02T23:42:36.977Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "7a9dbabb-55b2-4a28-884b-60e20c65d25e",
+      "role": "agent",
+      "content": "Mən bu söhbətdə nə qədər token işlədildiyini dəqiq görə bilmirəm (token sayğacına və ya istifadə statistikasına çıxışım yoxdur). Dəqiq məlumatı tətbiqin öz parametrlərindən və ya istifadə (usage) bölməsindən yoxlaya bilərsiniz.\n\nHazırda **Gemini 4 Hydrogen (Low)** rejimində olduğunuz üçün, digər yüksək (High) rejimlərlə müqayisədə daha az token sərf olunur.",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-low",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "b28cc17e-6285-4785-8951-77125f021a45",
+      "created_at": "2026-12-02T23:42:41.979Z",
+      "sender": "macOS",
       "is_cancelled": false
     }
   ]
